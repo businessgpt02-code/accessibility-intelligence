@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #0f172a;
+    /* Slate 900 */
+    --color-secondary: #0ea5e9;
+    /* Sky 500 */
+    --color-accent: #f43f5e;
+    /* Rose 500 */
+
+    --font-serif: "Playfair Display", serif;
+    --font-sans: "Lato", sans-serif;
+
+    --animate-fade-in: fadeIn 0.8s ease-out forwards;
+}
+
+@layer base {
+    body {
+        @apply bg-slate-50 text-slate-800 font-sans antialiased;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        @apply font-serif text-slate-900;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Custom Scrollbar for academic feel */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-slate-50;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400;
+}
